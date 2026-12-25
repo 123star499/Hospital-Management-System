@@ -1,16 +1,38 @@
-# React + Vite
+# 🏥 Hospital Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive **Hospital Management System** built with **React**, **Vite**, **Tailwind CSS**, and **Recharts**, using browser `localStorage` for real-time data persistence and synchronization across modules.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
+**[View Live Application](https://hospital-management-system-sigma-red-93.vercel.app/)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Key Features
 
-## React Compiler
+- **Interactive Dashboard:** Overview cards for appointments, doctors, patients, and revenue with side-by-side analytics charts powered by Recharts.
+- **Doctor Management (`DoctorList`):**
+  - Full CRUD operations (Add, Edit, Delete with confirmation).
+  - Live **Active / Inactive** shift status badge based on current time.
+  - Search by name/specialization, department filter dropdown, and pagination.
+  - Direct **Book Now** button that opens the appointment form with doctor details pre-filled.
+- **Patient Management (`PatientList`):**
+  - Full CRUD operations (Add, Edit, Delete with confirmation).
+  - Auto-generated unique **Appointment ID** (`APP-0001`, etc.) and doctor/date-wise **Token Numbers**.
+  - Multi-filter search (by Patient Name, Disease, Doctor, or Appointment ID) and pagination.
+- **Settings & Data Management:**
+  - Export full backup as `.json`, import existing data, or reset to default.
+- **Real-Time Sync:** Uses custom `hospitalDataUpdated` events alongside `localStorage` so Dashboard metrics, charts, and lists stay synchronized instantly.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- **Frontend:** React, Vite
+- **Styling:** Tailwind CSS
+- **Charts:** Recharts
+- **Icons:** React Icons / Lucide React
+- **State & Storage:** React Hooks (`useState`, `useEffect`), `localStorage`
+- **Deployment:** Vercel
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Run Locally
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/123star499/Hospital-Management-System.git](https://github.com/123star499/Hospital-Management-System.git)
+   cd Hospital-Management-System
